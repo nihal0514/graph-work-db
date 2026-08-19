@@ -97,6 +97,10 @@ def cmd_run(args: argparse.Namespace) -> int:
                 "caveats": ["run aborted with an exception — see error"],
             }
             print(f"FAILED {key}:\n{payload['error']}", file=sys.stderr)
+            fail_path = RESULTS_DIR / f"{key}.failed.json"
+            fail_path.write_text(json.dumps(payload, indent=2))
+            print(f"  wrote failure log {fail_path} (previous successful results kept)")
+            continue
         payload["generated_at"] = datetime.now(timezone.utc).isoformat()
         payload["quick"] = bool(args.quick)
         out = RESULTS_DIR / f"{key}.json"

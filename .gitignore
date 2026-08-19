@@ -9,6 +9,6 @@ __pycache__/
 data/raw/
 data/processed/
 *.log
-.DS_Store
+results/*.failed.json
 .idea/
 .vscode/

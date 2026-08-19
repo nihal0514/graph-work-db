@@ -122,22 +122,22 @@ Identical questions everywhere. Cypher text is shared in `bench/queries.py`. AGE
 
 <!-- RESULTS:START -->
 
-Missing from this result set: CognoDB Cloud c0. Re-run those keys to fill the column.
+All five platforms present.
 
 ### Data loading
 
 | Metric | CognoDB Cloud c0 | Neo4j Community 5.26 | Memgraph 2.22 | FalkorDB 4.12 | Apache AGE (PostgreSQL 18) |
 | --- | --- | --- | --- | --- | --- |
-| Nodes / s | not run | 5367.9 | 122491.5 | 434136.3 | 357264.8 |
-| Relationships / s | not run | 13352.7 | 132109.8 | 25160.5 | 255894.6 |
-| Total wall-clock (s) | not run | 34.3 | 3.4 | 14.1 | 1.5 |
+| Nodes / s | 3800.0 | 5367.9 | 107252.4 | 376755.9 | 542396.9 |
+| Relationships / s | 3478.1 | 13352.7 | 74192.5 | 25431.5 | 289724.2 |
+| Total wall-clock (s) | 110.0 | 34.3 | 5.5 | 14.0 | 1.3 |
 
 Load method per platform is listed in the methodology section. Node and relationship
 counts after load:
 
 | Platform | Nodes | Relationships |
 | --- | --- | --- |
-| CognoDB Cloud c0 | not run | not run |
+| CognoDB Cloud c0 | 27770 | 352807 |
 | Neo4j Community 5.26 | 27770 | 352807 |
 | Memgraph 2.22 | 27770 | 352807 |
 | FalkorDB 4.12 | 27770 | 352807 |
@@ -151,8 +151,8 @@ from other latencies is an estimate of engine time, not a measurement of it.
 
 | Metric | CognoDB Cloud c0 | Neo4j Community 5.26 | Memgraph 2.22 | FalkorDB 4.12 | Apache AGE (PostgreSQL 18) |
 | --- | --- | --- | --- | --- | --- |
-| RETURN 1 p50 | not run | 0.96 | 0.34 | 0.28 | 0.35 |
-| RETURN 1 p95 | not run | 40.82 | 0.79 | 0.35 | 0.70 |
+| RETURN 1 p50 | 219.49 | 1.73 | 0.30 | 0.31 | 0.28 |
+| RETURN 1 p95 | 307.32 | 42.75 | 0.59 | 0.38 | 0.52 |
 
 ### Traversals, lookups, aggregations — warm
 
@@ -161,18 +161,18 @@ Each cell is milliseconds unless noted. `—` means the run produced no successf
 
 | Metric | CognoDB Cloud c0 | Neo4j Community 5.26 | Memgraph 2.22 | FalkorDB 4.12 | Apache AGE (PostgreSQL 18) |
 | --- | --- | --- | --- | --- | --- |
-| 1-hop p50 | not run | 0.55 | 0.24 | 0.20 | 3.05 |
-| 1-hop p95 | not run | 0.86 | 0.33 | 0.27 | 45.51 |
-| 2-hop p50 | not run | 0.70 | 0.25 | 0.20 | 3.30 |
-| 2-hop p95 | not run | 2.75 | 0.30 | 0.26 | 46.88 |
-| 3-hop p50 | not run | 1.03 | 0.34 | 0.25 | 98.99 |
-| 3-hop p95 | not run | 8.31 | 1.14 | 0.48 | 192.25 |
-| Point lookup p50 | not run | 0.81 | 0.25 | 0.25 | 2.86 |
-| Point lookup p95 | not run | 28.66 | 0.34 | 0.30 | 5.67 |
-| Filtered lookup p50 | not run | 0.69 | 0.24 | 0.20 | 2.61 |
-| Filtered lookup p95 | not run | 1.07 | 0.30 | 0.24 | 6.83 |
-| Aggregation p50 | not run | 86.37 | 74.26 | 88.29 | 2.10 s |
-| Aggregation p95 | not run | 188.45 | 82.80 | 93.98 | 2.69 s |
+| 1-hop p50 | 225.82 | 2.07 | 0.37 | 0.21 | 189.22 |
+| 1-hop p95 | 307.44 | 76.28 | 1.07 | 0.24 | 289.66 |
+| 2-hop p50 | 220.12 | 1.39 | 0.26 | 0.20 | 3.62 |
+| 2-hop p95 | 308.62 | 10.34 | 0.43 | 0.24 | 47.45 |
+| 3-hop p50 | 267.15 | 1.76 | 0.38 | 0.29 | 98.20 |
+| 3-hop p95 | 322.07 | 65.80 | 1.11 | 0.50 | 199.90 |
+| Point lookup p50 | 218.99 | 2.35 | 0.24 | 0.22 | 3.25 |
+| Point lookup p95 | 307.73 | 70.69 | 0.39 | 0.26 | 45.08 |
+| Filtered lookup p50 | 238.10 | 1.92 | 0.33 | 0.21 | 3.05 |
+| Filtered lookup p95 | 309.15 | 75.99 | 0.75 | 0.23 | 44.55 |
+| Aggregation p50 | 698.92 | 88.59 | 76.83 | 88.36 | 1.80 s |
+| Aggregation p95 | 817.59 | 171.17 | 84.91 | 94.40 | 2.41 s |
 
 ### Same queries — cold / first-batch
 
@@ -180,10 +180,10 @@ First 25 iterations after connect+load, before the warm window.
 
 | Metric | CognoDB Cloud c0 | Neo4j Community 5.26 | Memgraph 2.22 | FalkorDB 4.12 | Apache AGE (PostgreSQL 18) |
 | --- | --- | --- | --- | --- | --- |
-| 1-hop p50 | not run | 0.60 | 0.23 | 0.24 | 2.91 |
-| 1-hop p95 | not run | 0.96 | 0.34 | 0.37 | 3.34 |
-| Point lookup p50 | not run | 1.18 | 0.34 | 0.29 | 3.51 |
-| Point lookup p95 | not run | 8.26 | 0.51 | 0.51 | 35.01 |
+| 1-hop p50 | 218.04 | 3.87 | 0.45 | 0.23 | 112.41 |
+| 1-hop p95 | 307.05 | 89.06 | 0.83 | 0.32 | 272.92 |
+| Point lookup p50 | 218.54 | 2.85 | 0.34 | 0.25 | 3.92 |
+| Point lookup p95 | 297.24 | 78.96 | 0.89 | 0.32 | 37.64 |
 
 ### Mixed concurrent read/write
 
@@ -192,15 +192,15 @@ level (5 s in `--quick` smoke runs).
 
 | Metric | CognoDB Cloud c0 | Neo4j Community 5.26 | Memgraph 2.22 | FalkorDB 4.12 | Apache AGE (PostgreSQL 18) |
 | --- | --- | --- | --- | --- | --- |
-| c=1 qps | — | 1263.4 | 3985.7 | 5141.6 | 144.1 |
-| c=1 read p50 | — | 0.30 | 0.23 | 0.19 | 3.17 |
-| c=1 read p95 | — | 0.69 | 0.30 | 0.21 | 46.85 |
-| c=10 qps | — | 1361.8 | 348.3 | 5862.5 | 55.0 |
-| c=10 read p50 | — | 2.02 | 2.29 | 0.56 | 196.66 |
-| c=10 read p95 | — | 63.26 | 134.62 | 1.04 | 298.47 |
-| c=40 qps | — | 1040.5 | 43.5 | 4540.7 | 49.5 |
-| c=40 read p50 | — | 10.68 | 403.58 | 2.68 | 597.25 |
-| c=40 read p95 | — | 101.93 | 1.10 s | 70.93 | 1.50 s |
+| c=1 qps | 3.7 | 594.8 | 3434.9 | 5331.3 | 160.2 |
+| c=1 read p50 | 222.74 | 0.45 | 0.23 | 0.18 | 3.23 |
+| c=1 read p95 | 307.14 | 1.07 | 0.36 | 0.20 | 46.54 |
+| c=10 qps | 40.2 | 308.8 | 498.5 | 6001.2 | 54.9 |
+| c=10 read p50 | 227.02 | 3.98 | 1.75 | 0.57 | 197.19 |
+| c=10 read p95 | 248.78 | 95.88 | 97.46 | 1.03 | 300.37 |
+| c=40 qps | 168.1 | 459.9 | 35.4 | 5004.2 | 48.9 |
+| c=40 read p50 | 224.07 | 94.14 | 401.46 | 2.57 | 698.16 |
+| c=40 read p95 | 242.52 | 127.26 | 2.99 s | 69.11 | 1.49 s |
 
 ### Footprint
 
@@ -209,15 +209,15 @@ level (5 s in `--quick` smoke runs).
 | Advertised vCPU | 0.50 | 0.50 | 0.50 | 0.50 | 0.50 |
 | Advertised RAM (MB) | 512 | 512 | 512 | 512 | 512 |
 | Advertised disk (GB) | 1 | 1 | 1 | 1 | 1 |
-| Observed RSS (MB) | not run | 499.8 | 145.7 | 109.5 | 85.3 |
-| Observed store (MB) | not run | 531.0 | 399.0 | 1.0 | 177.0 |
-| Note | not run | docker stats on bench-neo4j; du -sm /data | docker stats on bench-memgraph; du -sm /var/lib/memgraph | docker stats on bench-falkordb; du -sm /data | docker stats on bench-age; du -sm /var/lib/postgresql |
+| Observed RSS (MB) | — | 499.8 | 198.0 | 187.4 | 219.3 |
+| Observed store (MB) | — | 531.0 | 339.0 | 1.0 | 289.0 |
+| Note | not observable (managed cloud does not expose cgroup counters to the client) | docker stats on bench-neo4j after load (RSS sampled 2026-08-19); du -sm /data = 531 MB. Sitting on the 512 MB cgroup ceiling. | docker stats on bench-memgraph; du -sm /var/lib/memgraph | docker stats on bench-falkordb; du -sm /data | docker stats on bench-age; du -sm /var/lib/postgresql |
 
 ### Indexes created
 
 | Platform | Indexes / constraints |
 | --- | --- |
-| CognoDB Cloud c0 | not run |
+| CognoDB Cloud c0 | CONSTRAINT UNIQUE Paper.paper_id, INDEX Paper(year) |
 | Neo4j Community 5.26 | CONSTRAINT UNIQUE Paper.paper_id, INDEX Paper(year) |
 | Memgraph 2.22 | INDEX Paper(paper_id), INDEX Paper(year), UNIQUE Paper.paper_id |
 | FalkorDB 4.12 | INDEX Paper(paper_id), INDEX Paper(year) |
@@ -225,11 +225,11 @@ level (5 s in `--quick` smoke runs).
 
 ### Harness-recorded caveats
 
-- **CognoDB Cloud c0**: not run in this result set.
+- **CognoDB Cloud c0**: mixed c=40: 1 errors
 - **Neo4j Community 5.26**: no extra caveats recorded by the harness.
-- **Memgraph 2.22**: mixed c=40: 1 errors
+- **Memgraph 2.22**: no extra caveats recorded by the harness.
 - **FalkorDB 4.12**: no extra caveats recorded by the harness.
-- **Apache AGE (PostgreSQL 18)**: mixed c=10: 3 errors; mixed c=40: 10 errors
+- **Apache AGE (PostgreSQL 18)**: mixed c=10: 2 errors; mixed c=40: 5 errors
 
 ### Charts
 
@@ -255,21 +255,21 @@ Raw per-platform JSON lives in `results/`. Charts are written to `charts/`.
 
 ## Analysis
 
-Numbers in the matrix are client-observed. This committed run filled four localhost columns; CognoDB Cloud is the fifth and needs your free c0 URI (see below). Read the localhost numbers in this order:
+Numbers in the matrix are client-observed. All five platforms are in this result set.
 
-1. **Look at the network floor first.** Local `RETURN 1` p50 is 0.3–1.0 ms. When you add CognoDB, that cell will mostly be WAN RTT from your laptop to `us-east4` / `europe-west1`. Subtracting it from other CognoDB latencies is an *estimate* of engine time, not a measurement of it.
+1. **Look at the network floor first.** Local `RETURN 1` p50 is 0.3–1.7 ms. CognoDB Cloud from this laptop is **219 ms p50 / 307 ms p95**. Point lookup, 1-hop, and 2-hop on CognoDB sit in the same 219–226 ms band. That is WAN RTT (India → the c0 region), not a 200× slower engine. Subtracting the floor from CognoDB latencies is an *estimate* of engine time. An app in the same region as the instance would see a different number.
 
-2. **Ingest is not one code path.** Neo4j, Memgraph, and FalkorDB all ingested via UNWIND batches of 1,000 from the same Python client. AGE used `load_labels_from_file` / `load_edges_from_file` (CSV bulk import) because Cypher `UNWIND` + double `MATCH` on AGE was ~1 batch/minute on 0.5 vCPU — a six-hour load is not a fair comparison, it is a failed experiment. AGE’s 1.5 s wall-clock is therefore “how fast is AGE’s bulk loader,” not “how fast is UNWIND.” That is disclosed here rather than hidden. Memgraph’s UNWIND (3.4 s, 132k rels/s) is the in-memory-engine number. Neo4j’s 34 s is the durable-store number. FalkorDB’s 14 s sits in between: sparse-matrix ingest, still UNWIND.
+2. **Ingest is not one code path.** Neo4j, Memgraph, FalkorDB, and CognoDB ingested via UNWIND batches of 1,000 from the same Python client. AGE used `load_labels_from_file` / `load_edges_from_file` (CSV bulk import) because Cypher `UNWIND` + double `MATCH` on AGE was ~1 batch/minute on 0.5 vCPU — a six-hour load is not a fair comparison. AGE’s ~1.3 s wall-clock is therefore “how fast is AGE’s bulk loader,” not “how fast is UNWIND.” CognoDB ingest was ~110 s / ~3.5k rels/s: each batch pays a WAN round-trip. Memgraph’s UNWIND (~5.5 s) is the in-memory-engine number. Neo4j’s 34 s is the durable-store number. FalkorDB’s 14 s sits in between.
 
-3. **Hop depth is where architecture shows.** On this citation graph, Memgraph and FalkorDB answer 1-/2-/3-hop `count` in well under a millisecond p50. Neo4j is ~0.5–1.0 ms p50 and a fatter p95 (GC / page cache on a 180 MB heap). AGE’s 3-hop p50 is ~99 ms — two orders of magnitude — which is the relational join tax on a starved Postgres. If you only needed point lookup, AGE’s 2.9 ms would have been fine. That is why hop depth is in the brief.
+3. **Hop depth is where architecture shows — once you are not on the WAN.** On loopback, Memgraph and FalkorDB answer 1-/2-/3-hop `count` in well under a millisecond p50. Neo4j is ~1.4–2.1 ms p50 with a fat p95 (GC on a 180 MB heap inside a 512 MB cap). AGE’s 3-hop p50 is ~98 ms. CognoDB’s 3-hop p50 is 267 ms: about 219 ms floor + ~50 ms of extra work, which is in the same order as AGE, not FalkorDB. If you only needed point lookup, AGE’s 3 ms on localhost would have been fine. That is why hop depth is in the brief.
 
-4. **Aggregation is a different question.** `count(*)` grouped by `year` across 352k edges is ~75–90 ms on the three native graph engines and **2.1 s** on AGE. Same Cypher shape, different executor.
+4. **Aggregation is a different question.** `count(*)` grouped by `year` across 352k edges is ~77–89 ms on Neo4j / Memgraph / FalkorDB, **699 ms on CognoDB** (floor plus real work), and **1.8 s on AGE**.
 
-5. **Concurrency on 0.5 vCPU is supposed to look ugly, and it does — unevenly.** FalkorDB holds ~4.5–5.9k qps from 1 to 40 clients. Neo4j stays around 1.0–1.4k qps (the pool queues, it does not fall over). Memgraph is the warning label: 3986 qps at 1 client, 348 at 10, **44 qps at 40** with one error. An in-memory engine that wins the single-threaded table can still lose the mixed-load table when writes and a 400 MB cap collide. AGE mixed c=10/40 recorded 3 and 10 errors; those rows are in the caveats list, not deleted.
+5. **Concurrency.** FalkorDB holds thousands of qps from 1 to 40 clients on loopback. Neo4j stays in the hundreds. Memgraph still wins single-client and still bends hard as clients increase. CognoDB mixed qps **rises** with concurrency (3.7 → 40 → 168): a latency-bound WAN link that gets pipelined. One error at CognoDB c=40 is in the caveats list, not deleted.
 
-6. **Footprint.** After load, `docker stats` RSS was Neo4j **500 MB** (against a 512 MB cap — it is sitting on the ceiling), Memgraph 146 MB, FalkorDB 110 MB, AGE 85 MB. Neo4j’s on-disk `/data` was 531 MB; that is why the dataset is 350k edges and not a million. Docker Desktop on macOS does not enforce the 1 GB disk SKU as a quota.
+6. **Footprint.** Neo4j RSS sits on the 512 MB ceiling (~500 MB) with ~531 MB on disk. CognoDB’s console showed 218 MB / 1 GiB for the same graph — compact on disk, memory not exposed to the client (“not observable”).
 
-7. **What this does *not* say.** It does not say CognoDB is faster or slower than Neo4j as an engine — that column is empty until you point the same harness at `bolt+s://…`. It does not say FalkorDB “wins graphs”; it says FalkorDB’s GraphBLAS engine, on loopback, under this cap, on this graph, was the throughput curve that did not bend. It does not say AGE is a bad graph database; it says a graph extension on PostgreSQL, at 0.5 vCPU, pays for 3-hop and group-by in milliseconds you can see.
+7. **What this does *not* say.** It does not say CognoDB is slower than Neo4j as an engine; it says a free c0 in another region answers this laptop in ~220 ms. It does not say FalkorDB “wins graphs”; it says that engine, on loopback, under this cap, on this graph, was the throughput curve that did not bend. It does not say AGE is a bad graph database; it says a graph extension on PostgreSQL, at 0.5 vCPU, pays for 3-hop and group-by in milliseconds you can see.
 
 None of this is a product recommendation. It is a lab notebook for a 512 MB box.
 

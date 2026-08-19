@@ -1,0 +1,239 @@
+{
+  "platform": "cognodb",
+  "display": "CognoDB Cloud c0",
+  "ingest": {
+    "nodes": 27770,
+    "relationships": 352807,
+    "node_seconds": 7.308,
+    "rel_seconds": 101.436,
+    "index_seconds": 1.263,
+    "total_seconds": 110.006,
+    "nodes_per_s": 3800.0,
+    "rels_per_s": 3478.1
+  },
+  "network_floor": {
+    "n": 30,
+    "p50_ms": 219.491,
+    "p95_ms": 307.321,
+    "p99_ms": 307.624,
+    "mean_ms": 245.373,
+    "stdev_ms": 36.873,
+    "min_ms": 216.015,
+    "max_ms": 307.731,
+    "errors": 0,
+    "timeouts": 0
+  },
+  "cold": {
+    "point_lookup": {
+      "n": 25,
+      "p50_ms": 218.541,
+      "p95_ms": 297.239,
+      "p99_ms": 305.544,
+      "mean_ms": 237.538,
+      "stdev_ms": 33.534,
+      "min_ms": 216.265,
+      "max_ms": 308.109,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "filtered_lookup": {
+      "n": 25,
+      "p50_ms": 243.799,
+      "p95_ms": 310.325,
+      "p99_ms": 321.078,
+      "mean_ms": 262.318,
+      "stdev_ms": 43.851,
+      "min_ms": 216.794,
+      "max_ms": 324.267,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "hop1": {
+      "n": 25,
+      "p50_ms": 218.04,
+      "p95_ms": 307.051,
+      "p99_ms": 308.193,
+      "mean_ms": 235.413,
+      "stdev_ms": 32.22,
+      "min_ms": 216.436,
+      "max_ms": 308.47,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "hop2": {
+      "n": 25,
+      "p50_ms": 219.323,
+      "p95_ms": 307.444,
+      "p99_ms": 308.734,
+      "mean_ms": 249.237,
+      "stdev_ms": 37.263,
+      "min_ms": 217.057,
+      "max_ms": 309.118,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "hop3": {
+      "n": 25,
+      "p50_ms": 230.603,
+      "p95_ms": 258.215,
+      "p99_ms": 271.653,
+      "mean_ms": 236.47,
+      "stdev_ms": 15.611,
+      "min_ms": 216.517,
+      "max_ms": 275.781,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "agg_by_year": {
+      "n": 25,
+      "p50_ms": 716.281,
+      "p95_ms": 813.044,
+      "p99_ms": 863.624,
+      "mean_ms": 711.86,
+      "stdev_ms": 58.573,
+      "min_ms": 612.815,
+      "max_ms": 878.063,
+      "errors": 0,
+      "timeouts": 0
+    }
+  },
+  "warm": {
+    "point_lookup": {
+      "n": 100,
+      "p50_ms": 218.987,
+      "p95_ms": 307.729,
+      "p99_ms": 320.304,
+      "mean_ms": 239.803,
+      "stdev_ms": 34.611,
+      "min_ms": 216.311,
+      "max_ms": 328.916,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "filtered_lookup": {
+      "n": 100,
+      "p50_ms": 238.102,
+      "p95_ms": 309.152,
+      "p99_ms": 319.281,
+      "mean_ms": 256.514,
+      "stdev_ms": 39.454,
+      "min_ms": 216.602,
+      "max_ms": 328.564,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "hop1": {
+      "n": 100,
+      "p50_ms": 225.817,
+      "p95_ms": 307.439,
+      "p99_ms": 324.278,
+      "mean_ms": 241.957,
+      "stdev_ms": 33.014,
+      "min_ms": 216.31,
+      "max_ms": 327.748,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "hop2": {
+      "n": 100,
+      "p50_ms": 220.121,
+      "p95_ms": 308.619,
+      "p99_ms": 309.898,
+      "mean_ms": 248.879,
+      "stdev_ms": 39.159,
+      "min_ms": 216.602,
+      "max_ms": 311.099,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "hop3": {
+      "n": 100,
+      "p50_ms": 267.154,
+      "p95_ms": 322.066,
+      "p99_ms": 330.866,
+      "mean_ms": 269.303,
+      "stdev_ms": 38.81,
+      "min_ms": 217.077,
+      "max_ms": 355.496,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "agg_by_year": {
+      "n": 100,
+      "p50_ms": 698.924,
+      "p95_ms": 817.594,
+      "p99_ms": 823.031,
+      "mean_ms": 696.883,
+      "stdev_ms": 54.574,
+      "min_ms": 605.477,
+      "max_ms": 828.208,
+      "errors": 0,
+      "timeouts": 0
+    }
+  },
+  "mixed": [
+    {
+      "concurrency": 1,
+      "duration_s": 20.0,
+      "reads": 59,
+      "writes": 15,
+      "errors": 0,
+      "qps": 3.7,
+      "read_p50_ms": 222.743,
+      "read_p95_ms": 307.142,
+      "write_p50_ms": 255.032,
+      "write_p95_ms": 617.947
+    },
+    {
+      "concurrency": 10,
+      "duration_s": 20.0,
+      "reads": 645,
+      "writes": 159,
+      "errors": 0,
+      "qps": 40.2,
+      "read_p50_ms": 227.016,
+      "read_p95_ms": 248.776,
+      "write_p50_ms": 236.904,
+      "write_p95_ms": 292.875
+    },
+    {
+      "concurrency": 40,
+      "duration_s": 20.0,
+      "reads": 2675,
+      "writes": 687,
+      "errors": 1,
+      "qps": 168.1,
+      "read_p50_ms": 224.071,
+      "read_p95_ms": 242.523,
+      "write_p50_ms": 233.509,
+      "write_p95_ms": 256.243
+    }
+  ],
+  "footprint": {
+    "advertised_vcpu": 0.5,
+    "advertised_ram_mb": 512,
+    "advertised_disk_gb": 1.0,
+    "observed_memory_mb": null,
+    "observed_store_mb": null,
+    "observed_cpu_pct": null,
+    "note": "not observable (managed cloud does not expose cgroup counters to the client)"
+  },
+  "indexes": [
+    "CONSTRAINT UNIQUE Paper.paper_id",
+    "INDEX Paper(year)"
+  ],
+  "counts": {
+    "nodes": 27770,
+    "relationships": 352807
+  },
+  "caveats": [
+    "mixed c=40: 1 errors"
+  ],
+  "error": null,
+  "warmup": 25,
+  "iterations": 100,
+  "seed": 42,
+  "query_timeout_s": 60.0,
+  "generated_at": "2026-08-19T10:00:37.504199+00:00",
+  "quick": false
+}

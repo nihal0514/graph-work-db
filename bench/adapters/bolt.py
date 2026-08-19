@@ -70,9 +70,20 @@ class BoltAdapter(GraphAdapter):
         return self._run(cypher, params)
 
     def wipe(self) -> None:
+        # Neo4j 5 caps transaction memory at ~70% of the 180 MB heap (~126 MB).
+        # DETACH DELETE of 5,000 nodes in one tx blows that on this dataset.
+        if self.dialect == "neo4j":
+            try:
+                self._run_write(
+                    "MATCH (n) CALL { WITH n DETACH DELETE n } IN TRANSACTIONS OF 200 ROWS"
+                )
+                return
+            except Neo4jError:
+                pass
+        batch = 200 if self.dialect == "neo4j" else 5000
         while True:
             rows = self._run_write(
-                "MATCH (n) WITH n LIMIT 5000 DETACH DELETE n RETURN count(n) AS n"
+                f"MATCH (n) WITH n LIMIT {batch} DETACH DELETE n RETURN count(n) AS n"
             )
             deleted = rows[0]["n"] if rows else 0
             if not deleted:

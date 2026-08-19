@@ -20,5 +20,5 @@
   "seed": 42,
   "mixed": {"duration_s": 20, "concurrency": [1, 10, 40], "write_frac": 0.2},
   "generated_at": "2026-08-19T07:46:00Z",
-  "cognodb": "not run in this result set — requires COGNODB_URI and COGNODB_PASSWORD"
+  "cognodb": "ran 2026-08-19 against db-728f2ce4 (free c0, 512 MB, 0.5 vCPU burst). Client in India; RETURN 1 p50 = 219 ms (WAN floor)."
 }
