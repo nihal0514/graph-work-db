@@ -1,0 +1,24 @@
+{
+  "client_os": "macOS 15.6",
+  "arch": "arm64",
+  "python": "3.12.12",
+  "docker_images": {
+    "neo4j": "neo4j:5.26-community",
+    "memgraph": "memgraph/memgraph:2.22.1",
+    "falkordb": "falkordb/falkordb:v4.12.4",
+    "age": "apache/age:latest (PostgreSQL 18.1)"
+  },
+  "resource_cap": {"vcpu": 0.5, "ram_mb": 512, "disk_gb": 1},
+  "dataset": {
+    "name": "SNAP cit-HepTh",
+    "url": "https://snap.stanford.edu/data/cit-HepTh.html",
+    "nodes": 27770,
+    "relationships": 352807
+  },
+  "warmup": 25,
+  "iterations": 100,
+  "seed": 42,
+  "mixed": {"duration_s": 20, "concurrency": [1, 10, 40], "write_frac": 0.2},
+  "generated_at": "2026-08-19T07:46:00Z",
+  "cognodb": "not run in this result set — requires COGNODB_URI and COGNODB_PASSWORD"
+}

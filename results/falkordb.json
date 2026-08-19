@@ -1,0 +1,237 @@
+{
+  "platform": "falkordb",
+  "display": "FalkorDB 4.12",
+  "ingest": {
+    "nodes": 27770,
+    "relationships": 352807,
+    "node_seconds": 0.064,
+    "rel_seconds": 14.022,
+    "index_seconds": 0.019,
+    "total_seconds": 14.105,
+    "nodes_per_s": 434136.3,
+    "rels_per_s": 25160.5
+  },
+  "network_floor": {
+    "n": 30,
+    "p50_ms": 0.282,
+    "p95_ms": 0.347,
+    "p99_ms": 0.354,
+    "mean_ms": 0.29,
+    "stdev_ms": 0.029,
+    "min_ms": 0.231,
+    "max_ms": 0.355,
+    "errors": 0,
+    "timeouts": 0
+  },
+  "cold": {
+    "point_lookup": {
+      "n": 25,
+      "p50_ms": 0.286,
+      "p95_ms": 0.513,
+      "p99_ms": 24.913,
+      "mean_ms": 1.601,
+      "stdev_ms": 6.461,
+      "min_ms": 0.248,
+      "max_ms": 32.61,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "filtered_lookup": {
+      "n": 25,
+      "p50_ms": 0.258,
+      "p95_ms": 0.317,
+      "p99_ms": 0.349,
+      "mean_ms": 0.258,
+      "stdev_ms": 0.033,
+      "min_ms": 0.211,
+      "max_ms": 0.357,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "hop1": {
+      "n": 25,
+      "p50_ms": 0.238,
+      "p95_ms": 0.366,
+      "p99_ms": 35.006,
+      "mean_ms": 2.072,
+      "stdev_ms": 9.139,
+      "min_ms": 0.22,
+      "max_ms": 45.938,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "hop2": {
+      "n": 25,
+      "p50_ms": 0.217,
+      "p95_ms": 0.249,
+      "p99_ms": 0.31,
+      "mean_ms": 0.221,
+      "stdev_ms": 0.027,
+      "min_ms": 0.192,
+      "max_ms": 0.329,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "hop3": {
+      "n": 25,
+      "p50_ms": 0.279,
+      "p95_ms": 0.423,
+      "p99_ms": 0.469,
+      "mean_ms": 0.295,
+      "stdev_ms": 0.083,
+      "min_ms": 0.184,
+      "max_ms": 0.483,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "agg_by_year": {
+      "n": 25,
+      "p50_ms": 87.885,
+      "p95_ms": 92.437,
+      "p99_ms": 95.239,
+      "mean_ms": 76.983,
+      "stdev_ms": 21.947,
+      "min_ms": 38.024,
+      "max_ms": 96.103,
+      "errors": 0,
+      "timeouts": 0
+    }
+  },
+  "warm": {
+    "point_lookup": {
+      "n": 100,
+      "p50_ms": 0.249,
+      "p95_ms": 0.296,
+      "p99_ms": 0.304,
+      "mean_ms": 0.251,
+      "stdev_ms": 0.024,
+      "min_ms": 0.207,
+      "max_ms": 0.305,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "filtered_lookup": {
+      "n": 100,
+      "p50_ms": 0.203,
+      "p95_ms": 0.241,
+      "p99_ms": 0.27,
+      "mean_ms": 0.204,
+      "stdev_ms": 0.024,
+      "min_ms": 0.162,
+      "max_ms": 0.281,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "hop1": {
+      "n": 100,
+      "p50_ms": 0.198,
+      "p95_ms": 0.267,
+      "p99_ms": 0.297,
+      "mean_ms": 0.206,
+      "stdev_ms": 0.028,
+      "min_ms": 0.171,
+      "max_ms": 0.3,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "hop2": {
+      "n": 100,
+      "p50_ms": 0.203,
+      "p95_ms": 0.261,
+      "p99_ms": 0.292,
+      "mean_ms": 0.21,
+      "stdev_ms": 0.026,
+      "min_ms": 0.176,
+      "max_ms": 0.346,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "hop3": {
+      "n": 100,
+      "p50_ms": 0.251,
+      "p95_ms": 0.477,
+      "p99_ms": 0.726,
+      "mean_ms": 0.431,
+      "stdev_ms": 1.506,
+      "min_ms": 0.176,
+      "max_ms": 15.311,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "agg_by_year": {
+      "n": 100,
+      "p50_ms": 88.29,
+      "p95_ms": 93.979,
+      "p99_ms": 97.56,
+      "mean_ms": 78.806,
+      "stdev_ms": 20.734,
+      "min_ms": 38.141,
+      "max_ms": 101.562,
+      "errors": 0,
+      "timeouts": 0
+    }
+  },
+  "mixed": [
+    {
+      "concurrency": 1,
+      "duration_s": 20.0,
+      "reads": 82109,
+      "writes": 20722,
+      "errors": 0,
+      "qps": 5141.55,
+      "read_p50_ms": 0.188,
+      "read_p95_ms": 0.214,
+      "write_p50_ms": 0.196,
+      "write_p95_ms": 0.222
+    },
+    {
+      "concurrency": 10,
+      "duration_s": 20.0,
+      "reads": 93563,
+      "writes": 23687,
+      "errors": 0,
+      "qps": 5862.5,
+      "read_p50_ms": 0.562,
+      "read_p95_ms": 1.041,
+      "write_p50_ms": 0.664,
+      "write_p95_ms": 1.251
+    },
+    {
+      "concurrency": 40,
+      "duration_s": 20.0,
+      "reads": 72891,
+      "writes": 17923,
+      "errors": 0,
+      "qps": 4540.7,
+      "read_p50_ms": 2.681,
+      "read_p95_ms": 70.926,
+      "write_p50_ms": 2.944,
+      "write_p95_ms": 71.786
+    }
+  ],
+  "footprint": {
+    "advertised_vcpu": 0.5,
+    "advertised_ram_mb": 512,
+    "advertised_disk_gb": 1.0,
+    "observed_memory_mb": 109.5,
+    "observed_store_mb": 1.0,
+    "observed_cpu_pct": 0.58,
+    "note": "docker stats on bench-falkordb; du -sm /data"
+  },
+  "indexes": [
+    "INDEX Paper(paper_id)",
+    "INDEX Paper(year)"
+  ],
+  "counts": {
+    "nodes": 27770,
+    "relationships": 352807
+  },
+  "caveats": [],
+  "error": null,
+  "warmup": 25,
+  "iterations": 100,
+  "seed": 42,
+  "query_timeout_s": 60.0,
+  "generated_at": "2026-08-19T07:38:17.086030+00:00",
+  "quick": false
+}

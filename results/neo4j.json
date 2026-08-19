@@ -1,0 +1,237 @@
+{
+  "platform": "neo4j",
+  "display": "Neo4j Community 5.26",
+  "ingest": {
+    "nodes": 27770,
+    "relationships": 352807,
+    "node_seconds": 5.173,
+    "rel_seconds": 26.422,
+    "index_seconds": 2.703,
+    "total_seconds": 34.298,
+    "nodes_per_s": 5367.9,
+    "rels_per_s": 13352.7
+  },
+  "network_floor": {
+    "n": 30,
+    "p50_ms": 0.956,
+    "p95_ms": 40.816,
+    "p99_ms": 78.876,
+    "mean_ms": 6.292,
+    "stdev_ms": 19.199,
+    "min_ms": 0.692,
+    "max_ms": 81.891,
+    "errors": 0,
+    "timeouts": 0
+  },
+  "cold": {
+    "point_lookup": {
+      "n": 25,
+      "p50_ms": 1.179,
+      "p95_ms": 8.262,
+      "p99_ms": 54.548,
+      "mean_ms": 4.592,
+      "stdev_ms": 13.525,
+      "min_ms": 0.724,
+      "max_ms": 68.88,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "filtered_lookup": {
+      "n": 25,
+      "p50_ms": 0.71,
+      "p95_ms": 2.01,
+      "p99_ms": 2.348,
+      "mean_ms": 0.89,
+      "stdev_ms": 0.491,
+      "min_ms": 0.534,
+      "max_ms": 2.439,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "hop1": {
+      "n": 25,
+      "p50_ms": 0.599,
+      "p95_ms": 0.965,
+      "p99_ms": 1.1,
+      "mean_ms": 0.654,
+      "stdev_ms": 0.166,
+      "min_ms": 0.48,
+      "max_ms": 1.142,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "hop2": {
+      "n": 25,
+      "p50_ms": 0.607,
+      "p95_ms": 0.941,
+      "p99_ms": 1.19,
+      "mean_ms": 0.678,
+      "stdev_ms": 0.183,
+      "min_ms": 0.485,
+      "max_ms": 1.267,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "hop3": {
+      "n": 25,
+      "p50_ms": 1.033,
+      "p95_ms": 2.283,
+      "p99_ms": 2.407,
+      "mean_ms": 1.143,
+      "stdev_ms": 0.542,
+      "min_ms": 0.555,
+      "max_ms": 2.407,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "agg_by_year": {
+      "n": 25,
+      "p50_ms": 95.461,
+      "p95_ms": 269.028,
+      "p99_ms": 445.362,
+      "mean_ms": 141.463,
+      "stdev_ms": 102.238,
+      "min_ms": 32.98,
+      "max_ms": 497.419,
+      "errors": 0,
+      "timeouts": 0
+    }
+  },
+  "warm": {
+    "point_lookup": {
+      "n": 100,
+      "p50_ms": 0.805,
+      "p95_ms": 28.656,
+      "p99_ms": 84.092,
+      "mean_ms": 4.746,
+      "stdev_ms": 15.92,
+      "min_ms": 0.547,
+      "max_ms": 84.639,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "filtered_lookup": {
+      "n": 100,
+      "p50_ms": 0.685,
+      "p95_ms": 1.072,
+      "p99_ms": 68.83,
+      "mean_ms": 2.754,
+      "stdev_ms": 11.699,
+      "min_ms": 0.529,
+      "max_ms": 75.467,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "hop1": {
+      "n": 100,
+      "p50_ms": 0.546,
+      "p95_ms": 0.858,
+      "p99_ms": 61.1,
+      "mean_ms": 1.876,
+      "stdev_ms": 9.183,
+      "min_ms": 0.441,
+      "max_ms": 70.324,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "hop2": {
+      "n": 100,
+      "p50_ms": 0.698,
+      "p95_ms": 2.755,
+      "p99_ms": 66.106,
+      "mean_ms": 2.819,
+      "stdev_ms": 10.887,
+      "min_ms": 0.455,
+      "max_ms": 70.511,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "hop3": {
+      "n": 100,
+      "p50_ms": 1.035,
+      "p95_ms": 8.315,
+      "p99_ms": 71.283,
+      "mean_ms": 4.773,
+      "stdev_ms": 14.491,
+      "min_ms": 0.473,
+      "max_ms": 77.811,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "agg_by_year": {
+      "n": 100,
+      "p50_ms": 86.371,
+      "p95_ms": 188.451,
+      "p99_ms": 199.564,
+      "mean_ms": 90.653,
+      "stdev_ms": 46.36,
+      "min_ms": 31.585,
+      "max_ms": 269.008,
+      "errors": 0,
+      "timeouts": 0
+    }
+  },
+  "mixed": [
+    {
+      "concurrency": 1,
+      "duration_s": 20.0,
+      "reads": 20165,
+      "writes": 5103,
+      "errors": 0,
+      "qps": 1263.4,
+      "read_p50_ms": 0.303,
+      "read_p95_ms": 0.692,
+      "write_p50_ms": 0.405,
+      "write_p95_ms": 1.144
+    },
+    {
+      "concurrency": 10,
+      "duration_s": 20.0,
+      "reads": 21761,
+      "writes": 5476,
+      "errors": 0,
+      "qps": 1361.85,
+      "read_p50_ms": 2.024,
+      "read_p95_ms": 63.26,
+      "write_p50_ms": 2.2,
+      "write_p95_ms": 68.197
+    },
+    {
+      "concurrency": 40,
+      "duration_s": 20.0,
+      "reads": 16655,
+      "writes": 4155,
+      "errors": 0,
+      "qps": 1040.5,
+      "read_p50_ms": 10.678,
+      "read_p95_ms": 101.928,
+      "write_p50_ms": 11.314,
+      "write_p95_ms": 111.307
+    }
+  ],
+  "footprint": {
+    "advertised_vcpu": 0.5,
+    "advertised_ram_mb": 512,
+    "advertised_disk_gb": 1.0,
+    "observed_memory_mb": 499.8,
+    "observed_store_mb": 531.0,
+    "observed_cpu_pct": 0.82,
+    "note": "docker stats on bench-neo4j; du -sm /data"
+  },
+  "indexes": [
+    "CONSTRAINT UNIQUE Paper.paper_id",
+    "INDEX Paper(year)"
+  ],
+  "counts": {
+    "nodes": 27770,
+    "relationships": 352807
+  },
+  "caveats": [],
+  "error": null,
+  "warmup": 25,
+  "iterations": 100,
+  "seed": 42,
+  "query_timeout_s": 60.0,
+  "generated_at": "2026-08-19T07:39:33.520710+00:00",
+  "quick": false
+}

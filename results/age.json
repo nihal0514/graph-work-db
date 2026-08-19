@@ -1,0 +1,240 @@
+{
+  "platform": "age",
+  "display": "Apache AGE (PostgreSQL 18)",
+  "ingest": {
+    "nodes": 27770,
+    "relationships": 352807,
+    "node_seconds": 0.078,
+    "rel_seconds": 1.379,
+    "index_seconds": 0.028,
+    "total_seconds": 1.484,
+    "nodes_per_s": 357264.8,
+    "rels_per_s": 255894.6
+  },
+  "network_floor": {
+    "n": 30,
+    "p50_ms": 0.35,
+    "p95_ms": 0.699,
+    "p99_ms": 0.886,
+    "mean_ms": 0.386,
+    "stdev_ms": 0.153,
+    "min_ms": 0.232,
+    "max_ms": 0.897,
+    "errors": 0,
+    "timeouts": 0
+  },
+  "cold": {
+    "point_lookup": {
+      "n": 25,
+      "p50_ms": 3.513,
+      "p95_ms": 35.012,
+      "p99_ms": 48.245,
+      "mean_ms": 7.096,
+      "stdev_ms": 11.851,
+      "min_ms": 2.744,
+      "max_ms": 50.178,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "filtered_lookup": {
+      "n": 25,
+      "p50_ms": 2.694,
+      "p95_ms": 3.051,
+      "p99_ms": 35.469,
+      "mean_ms": 4.443,
+      "stdev_ms": 8.597,
+      "min_ms": 2.454,
+      "max_ms": 45.701,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "hop1": {
+      "n": 25,
+      "p50_ms": 2.906,
+      "p95_ms": 3.343,
+      "p99_ms": 34.351,
+      "mean_ms": 4.587,
+      "stdev_ms": 8.24,
+      "min_ms": 2.65,
+      "max_ms": 44.134,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "hop2": {
+      "n": 25,
+      "p50_ms": 3.258,
+      "p95_ms": 34.802,
+      "p99_ms": 47.445,
+      "mean_ms": 6.698,
+      "stdev_ms": 11.799,
+      "min_ms": 2.992,
+      "max_ms": 48.99,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "hop3": {
+      "n": 25,
+      "p50_ms": 93.144,
+      "p95_ms": 104.987,
+      "p99_ms": 171.947,
+      "mean_ms": 78.781,
+      "stdev_ms": 43.82,
+      "min_ms": 8.736,
+      "max_ms": 193.031,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "agg_by_year": {
+      "n": 25,
+      "p50_ms": 2389.16,
+      "p95_ms": 2685.829,
+      "p99_ms": 2781.6,
+      "mean_ms": 2195.541,
+      "stdev_ms": 386.116,
+      "min_ms": 1514.193,
+      "max_ms": 2805.329,
+      "errors": 0,
+      "timeouts": 0
+    }
+  },
+  "warm": {
+    "point_lookup": {
+      "n": 100,
+      "p50_ms": 2.858,
+      "p95_ms": 5.67,
+      "p99_ms": 48.248,
+      "mean_ms": 5.177,
+      "stdev_ms": 10.017,
+      "min_ms": 2.566,
+      "max_ms": 51.901,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "filtered_lookup": {
+      "n": 100,
+      "p50_ms": 2.608,
+      "p95_ms": 6.829,
+      "p99_ms": 51.949,
+      "mean_ms": 4.93,
+      "stdev_ms": 9.985,
+      "min_ms": 2.344,
+      "max_ms": 52.435,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "hop1": {
+      "n": 100,
+      "p50_ms": 3.049,
+      "p95_ms": 45.511,
+      "p99_ms": 52.606,
+      "mean_ms": 6.041,
+      "stdev_ms": 12.011,
+      "min_ms": 2.743,
+      "max_ms": 71.711,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "hop2": {
+      "n": 100,
+      "p50_ms": 3.296,
+      "p95_ms": 46.876,
+      "p99_ms": 52.352,
+      "mean_ms": 6.167,
+      "stdev_ms": 11.151,
+      "min_ms": 2.873,
+      "max_ms": 53.516,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "hop3": {
+      "n": 100,
+      "p50_ms": 98.989,
+      "p95_ms": 192.252,
+      "p99_ms": 201.953,
+      "mean_ms": 97.08,
+      "stdev_ms": 51.655,
+      "min_ms": 8.033,
+      "max_ms": 211.249,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "agg_by_year": {
+      "n": 100,
+      "p50_ms": 2104.318,
+      "p95_ms": 2689.856,
+      "p99_ms": 2705.294,
+      "mean_ms": 2117.066,
+      "stdev_ms": 365.461,
+      "min_ms": 1298.513,
+      "max_ms": 2804.435,
+      "errors": 0,
+      "timeouts": 0
+    }
+  },
+  "mixed": [
+    {
+      "concurrency": 1,
+      "duration_s": 20.0,
+      "reads": 2309,
+      "writes": 573,
+      "errors": 0,
+      "qps": 144.1,
+      "read_p50_ms": 3.174,
+      "read_p95_ms": 46.853,
+      "write_p50_ms": 3.532,
+      "write_p95_ms": 46.124
+    },
+    {
+      "concurrency": 10,
+      "duration_s": 20.0,
+      "reads": 885,
+      "writes": 216,
+      "errors": 3,
+      "qps": 55.05,
+      "read_p50_ms": 196.663,
+      "read_p95_ms": 298.471,
+      "write_p50_ms": 203.303,
+      "write_p95_ms": 400.854
+    },
+    {
+      "concurrency": 40,
+      "duration_s": 20.0,
+      "reads": 799,
+      "writes": 191,
+      "errors": 10,
+      "qps": 49.5,
+      "read_p50_ms": 597.255,
+      "read_p95_ms": 1499.404,
+      "write_p50_ms": 1100.548,
+      "write_p95_ms": 2145.933
+    }
+  ],
+  "footprint": {
+    "advertised_vcpu": 0.5,
+    "advertised_ram_mb": 512,
+    "advertised_disk_gb": 1.0,
+    "observed_memory_mb": 85.3,
+    "observed_store_mb": 177.0,
+    "observed_cpu_pct": 0.01,
+    "note": "docker stats on bench-age; du -sm /var/lib/postgresql"
+  },
+  "indexes": [
+    "INDEX Paper(paper_id) on AGE storage table",
+    "INDEX Paper(year) on AGE storage table"
+  ],
+  "counts": {
+    "nodes": 27770,
+    "relationships": 352807
+  },
+  "caveats": [
+    "mixed c=10: 3 errors",
+    "mixed c=40: 10 errors"
+  ],
+  "error": null,
+  "warmup": 25,
+  "iterations": 100,
+  "seed": 42,
+  "query_timeout_s": 60.0,
+  "generated_at": "2026-08-19T07:46:27.646035+00:00",
+  "quick": false
+}
